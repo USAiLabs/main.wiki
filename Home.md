@@ -1,6 +1,10 @@
-# USAiLabs Main Page
+# USAiLabs Wiki Homepage
 
 USAiLabs was created in 2019 to address the pent up demand for Ai, IOT, Machine Learning, and Robots.  We   innovate, tinker, educate, consult, research, and develop to awaken the American Competitive Spirit to innervate “Good ‘Ol Yankee Ingenuity”. This is the heart of harnessing TECH DIY (from the teaching, learning and R&D perspective).
+
+## Wiki Links for Learning
+* [[Robot Operating System (ROS) For Absolute Beginners]]
+* [[Installing Open Computer Vision (opencv)]]
 
 ## Projects Undertaken
 * SONIK - Universal Commercial Grade Robot Base good for Fire, Flood, Food, EMS 
@@ -17,9 +21,6 @@ Lend Me a Hand Project – pair of hands (one for training and one for use) 3D P
 * AIY VOICE and AIY Vision Kits - Intelligent Voice and Image Recognition Kits by Google
 * SLAM – Sensor based simultaneous location and mapping Roadmap – universal navigation
 
-## Wiki Links for Learning
-* [[Robot Operating System (ROS) For Absolute Beginners]]
-* [[Installing Open Computer Vision (opencv)]]
 
 ## Other Web sites for meeting announcements and Blogs
 Visit our LinkedIn group at https://www.linkedin.com/groups/12258074/ and our meetup at group https://www.meetup.com/HoustonRoboticsClub/
