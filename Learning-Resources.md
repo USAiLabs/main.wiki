@@ -100,7 +100,7 @@ excellent presentation "Using Lidar for robot navigation in a room"
 * Rand report on DOD's strategy for AI - This is a news release that includes a link to the 187 page report. Rand assesses three categories (enterprise AI; operational AI; and mission-support AI applications) annd makes recommendations.
 
 
-Not for learning, just relaxing
+## Not for learning, just relaxing
 * Videos about Robots and DIY
   * Simone Giertz - self proclaimed Queen of Sh***y robots.    https://www.youtube.com/channel/UC3KEoMzNz8eYnwBC34RaKCQMovies
 * Movies - Fantasize about the future world computers may lead us to:
